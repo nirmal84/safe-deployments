@@ -1,0 +1,29 @@
+{
+  "Version": "2012-10-17",
+  "Statement": [
+    {
+      "Sid": "AppConfigRead",
+      "Effect": "Allow",
+      "Action": [
+        "appconfig:ListDeployments",
+        "appconfig:GetDeployment",
+        "appconfig:GetHostedConfigurationVersion",
+        "appconfig:ListApplications",
+        "appconfig:ListEnvironments",
+        "appconfig:ListConfigurationProfiles"
+      ],
+      "Resource": "*"
+    },
+    {
+      "Sid": "AppConfigWrite",
+      "Effect": "Allow",
+      "Action": [
+        "appconfig:StartDeployment",
+        "appconfig:StopDeployment"
+      ],
+      "Resource": [
+        "arn:aws:appconfig:ap-southeast-2:ACCOUNT_ID:application/shopeasy*"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+# CDK
+cdk.out/
+*.js
+*.d.ts
+!jest.config.js
+
+# Node
+node_modules/
+npm-debug.log*
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+dist/
+build/
+*.egg
+.venv/
+venv/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
+.env.local
+*.pem
+credentials.json
+
+# Docker
+.docker/
+
+# Spec file (not needed in repo)
+appconfig-rollback-spec.docx

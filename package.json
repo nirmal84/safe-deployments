@@ -1,0 +1,26 @@
+{
+  "name": "safe-deployments",
+  "version": "1.0.0",
+  "description": "Safe Deployments Demo — AppConfig rollback via AWS DevOps Agent + AgentCore Gateway + MCP",
+  "main": "infra/app.ts",
+  "scripts": {
+    "build": "tsc",
+    "synth": "npx cdk synth",
+    "deploy": "npx cdk deploy --require-approval never",
+    "destroy": "npx cdk destroy",
+    "diff": "npx cdk diff"
+  },
+  "keywords": ["aws", "cdk", "appconfig", "devops-agent", "mcp", "safe-deployments"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "aws-cdk-lib": "^2.250.0",
+    "constructs": "^10.6.0"
+  },
+  "devDependencies": {
+    "@types/node": "^25.6.0",
+    "aws-cdk": "^2.1118.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^6.0.2"
+  }
+}

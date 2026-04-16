@@ -1,0 +1,14 @@
+{
+  "name": "appconfig-rollback-mcp",
+  "description": "FastMCP server for AppConfig deployment inspection and rollback",
+  "protocol": "MCP",
+  "entrypoint": "server.py",
+  "runtime": {
+    "type": "python",
+    "version": "3.12"
+  },
+  "transport": "streamable-http",
+  "environment": {
+    "AWS_REGION": "ap-southeast-2"
+  }
+}
